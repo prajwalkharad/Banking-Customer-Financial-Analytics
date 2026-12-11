@@ -36,3 +36,11 @@ End-to-End Banking Data Analytics Portfolio Project
 ---
 
 **Created by:** Prajwal Kharad
+
+## Dashboard Screenshots
+
+### Customer & Banking Overview
+![Customer Banking Overview](06.Screenshots/Customer_Banking_Overview.png)
+
+### Financial Analysis Dashboard
+![Financial Analysis Dashboard](06.Screenshots/Financial_Analysis_Dashboard.png)
